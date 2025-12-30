@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "research-server": {
+      "command": "python",
+      "args": [
+        "/media/dell-mcc/01DAD236571658001/learning/MCP/server/research_server.py"
+      ],
+      "env": {}
+    }
+  }
+}
